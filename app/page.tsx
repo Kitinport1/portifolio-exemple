@@ -1,4 +1,3 @@
-import Image from "next/image";
 
 export default function Home() {
   return (
@@ -18,7 +17,12 @@ export default function Home() {
           Desenvolvedora web Full Stack
         </p>
         </div>
+        <div>
+          <p>
+            Esse site esta rodando: {process.env.ENV}
+          </p>
       </div>
+    </div>
     </main>
   );
 }
